@@ -1,0 +1,5 @@
+client-config.json
+token.txt
+audit.log
+__pycache__/
+*.pyc
